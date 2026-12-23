@@ -4,17 +4,16 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Mahak Jain — Organic Growth Specialist | SEO, AEO &amp; GEO</title>
-<meta name="description" content="Organic growth specialist (SEO, AEO, GEO) helping B2B SaaS, e-commerce, D2C and international brands reach page one on Google, get cited in AI answers, and convert search visibility into qualified leads." />
+<meta name="description" content="Organic growth specialist (SEO, AEO, GEO) helping B2B SaaS, e-commerce, D2C and international brands reach page one on Google, earn AI citations, and convert search visibility into qualified leads." />
 <meta property="og:title" content="Mahak Jain — Organic Growth Specialist | SEO, AEO &amp; GEO" />
-<meta property="og:description" content="First page on Google. Cited in AI answers. Leads in your inbox. Organic growth specialist for SaaS, e-commerce, D2C and international brands." />
+<meta property="og:description" content="First page on Google. Cited in AI answers. Leads in your inbox." />
 <meta property="og:type" content="website" />
 <style>
   :root{
-    --navy:#0f1b2d; --navy2:#16294052; --ink:#1b2535; --muted:#5c6575;
-    --ivory:#faf8f3; --cream:#f3eee2; --gold:#c6a15b; --gold-d:#a8863f;
-    --line:#e9e3d4; --white:#ffffff; --accent-soft:#f5efe1;
-    --radius:16px; --shadow:0 18px 44px -22px rgba(15,27,45,.35); --shadow-sm:0 6px 18px -10px rgba(15,27,45,.25);
-    --maxw:1140px; --serif:Georgia,"Times New Roman",serif;
+    --navy:#0f1b2d;--ink:#1b2535;--muted:#5c6575;--ivory:#faf8f3;--cream:#f3eee2;
+    --gold:#c6a15b;--gold-d:#a8863f;--line:#e9e3d4;--white:#fff;--accent-soft:#f5efe1;
+    --radius:16px;--shadow:0 18px 44px -22px rgba(15,27,45,.35);--shadow-sm:0 6px 18px -10px rgba(15,27,45,.25);
+    --maxw:1140px;--serif:Georgia,"Times New Roman",serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -24,9 +23,11 @@
   section{padding:92px 0}
   h1,h2,h3{font-family:var(--serif);line-height:1.18;letter-spacing:-.01em;font-weight:700;color:var(--navy)}
   h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
-  .eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);background:var(--accent-soft);padding:7px 15px;border-radius:999px;font-family:inherit}
+  .ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.12em}
+  .eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);background:var(--accent-soft);padding:7px 15px;border-radius:999px;font-family:inherit}
   .muted{color:var(--muted)}
   .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.96rem;padding:14px 26px;border-radius:999px;transition:.2s transform,.2s box-shadow,.2s background;cursor:pointer;border:0}
+  .btn .ic{font-size:1.1em}
   .btn-gold{background:var(--gold);color:var(--navy)}
   .btn-gold:hover{background:var(--gold-d);transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(168,134,63,.6)}
   .btn-ghost-light{background:transparent;color:var(--cream);border:1.5px solid rgba(243,238,226,.4)}
@@ -36,34 +37,48 @@
   .btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
   .btn-outline:hover{border-color:var(--gold);color:var(--gold-d)}
 
-  header{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.85);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:60;background:rgba(250,248,243,.85);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
   .brand{font-family:var(--serif);font-weight:700;font-size:1.2rem;color:var(--navy)}
   .brand span{color:var(--gold-d)}
-  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links{display:flex;align-items:center;gap:26px}
   .nav-links a{font-size:.92rem;font-weight:600;color:#36405a}
   .nav-links a:hover{color:var(--gold-d)}
   .nav-cta{padding:10px 18px;font-size:.88rem}
   .burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--navy)}
 
-  .hero{background:radial-gradient(1100px 460px at 82% -12%,rgba(198,161,91,.22),transparent),linear-gradient(140deg,#0b1626,#0f1b2d 48%,#172c47);color:var(--cream);padding:100px 0 86px}
-  .hero .eyebrow{color:#e6cf9f;background:rgba(198,161,91,.14)}
-  .hero .wrap{text-align:center}
-  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);color:#fff;margin:22px auto 20px;max-width:18ch}
+  .hero{background:radial-gradient(1100px 460px at 85% -12%,rgba(198,161,91,.22),transparent),linear-gradient(140deg,#0b1626,#0f1b2d 48%,#172c47);color:var(--cream);padding:88px 0 80px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+  .hero .eyebrow{color:#e6cf9f;background:rgba(198,161,91,.14);animation:fadeUp .7s ease both}
+  .hero h1{font-size:clamp(2.1rem,4.4vw,3.3rem);color:#fff;margin:20px 0 18px;animation:fadeUp .7s .08s ease both}
   .hero h1 em{font-style:normal;color:var(--gold)}
-  .hero p.lead{font-size:clamp(1.02rem,1.9vw,1.2rem);color:#c3cad8;max-width:60ch;margin:0 auto}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 24px;justify-content:center}
-  .proof{font-size:.9rem;color:#aeb7c8;max-width:64ch;margin:0 auto;text-align:center}
-  .proof b{color:#fff}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px auto 0;max-width:640px}
-  .stat{background:rgba(255,255,255,.05);border:1px solid rgba(198,161,91,.22);border-radius:14px;padding:18px 20px}
-  .stat .n{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2rem);font-weight:700;color:var(--gold)}
-  .stat .l{font-size:.82rem;color:#aeb7c8;margin-top:3px}
+  .hero p.lead{font-size:clamp(1rem,1.7vw,1.15rem);color:#c3cad8;max-width:52ch;animation:fadeUp .7s .16s ease both}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;animation:fadeUp .7s .24s ease both}
+  .hstat{background:rgba(255,255,255,.05);border:1px solid rgba(198,161,91,.22);border-radius:14px;padding:14px 18px;flex:1;min-width:140px}
+  .hstat .n{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--gold)}
+  .hstat .l{font-size:.78rem;color:#aeb7c8;margin-top:2px}
 
-  .trust{background:var(--ivory);border-bottom:1px solid var(--line);padding:32px 0}
+  .formcard{background:var(--ivory);border-radius:20px;padding:28px 26px;box-shadow:0 30px 60px -28px rgba(0,0,0,.55);animation:fadeUp .7s .2s ease both}
+  .formcard h3{font-size:1.3rem;margin-bottom:4px}
+  .formcard .sub{font-size:.88rem;color:var(--muted);margin-bottom:18px}
+  .lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .lead-form label{display:block;font-size:.76rem;font-weight:700;color:#4a5265;margin:0 0 5px;text-transform:uppercase;letter-spacing:.04em}
+  .field{position:relative;margin-bottom:12px}
+  .field .fic{position:absolute;left:12px;top:37px;color:var(--gold-d);font-size:1rem;pointer-events:none}
+  .lead-form input,.lead-form select,.lead-form textarea{width:100%;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 12px 11px 36px;transition:.15s border-color,.15s box-shadow}
+  .lead-form textarea{padding-left:12px;min-height:84px;resize:vertical}
+  .lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(198,161,91,.18)}
+  .lead-form .btn{width:100%;justify-content:center;margin-top:4px}
+  .form-status{font-size:.9rem;margin-top:12px;text-align:center;display:none}
+  .form-status.ok{display:block;color:#0f7d57;font-weight:600}
+  .form-status.err{display:block;color:#b23b3b;font-weight:600}
+  .hp{position:absolute;left:-9999px;opacity:0}
+
+  .trust{background:var(--ivory);border-bottom:1px solid var(--line);padding:30px 0}
   .trust p{text-align:center;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:16px}
-  .logos{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 34px}
-  .logos span{font-family:var(--serif);font-weight:700;color:#9a927f;font-size:1.05rem}
+  .logos{display:grid;grid-template-columns:repeat(3,max-content);justify-content:center;gap:14px 16px}
+  .logos span{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:#7c7460;font-size:.92rem;background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
+  .logos .ic{color:var(--gold-d)}
 
   .sec-head{max-width:640px;margin:0 auto 54px;text-align:center}
   .sec-head p{margin-top:14px;color:var(--muted);font-size:1.05rem}
@@ -76,37 +91,44 @@
   .whyme p b{color:var(--gold)}
 
   .caps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:960px;margin:0 auto}
-  .cap{display:flex;gap:14px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:.2s transform,.2s box-shadow}
-  .cap:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm)}
-  .cap .dot{flex:none;width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--gold-d);display:flex;align-items:center;justify-content:center;font-weight:800;font-family:var(--serif);font-size:1rem}
+  .cap{display:flex;gap:16px;padding:22px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:.2s transform,.2s box-shadow,.2s border-color}
+  .cap:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm);border-color:#ddd3bb}
+  .cap .capic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--gold-d);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
   .cap h3{font-size:1.05rem;margin-bottom:3px;font-family:inherit;font-weight:700}
   .cap p{font-size:.9rem;color:var(--muted)}
 
   .tools{background:var(--ivory)}
   .toolgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:980px;margin:0 auto}
   .toolcol{text-align:center}
+  .toolcol .tic{font-size:1.5rem;color:var(--gold-d);margin-bottom:8px}
   .toolcol h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-d);margin-bottom:12px;font-weight:700}
   .toolcol ul{list-style:none;display:flex;flex-direction:column;gap:7px}
-  .toolcol li{font-size:.92rem;color:var(--ink);transition:color .15s;cursor:default}
+  .toolcol li{font-size:.92rem;color:var(--ink);transition:color .15s}
   .toolcol li:hover{color:var(--gold-d)}
 
-  .cards3{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:960px;margin:0 auto}
-  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:.22s transform,.22s box-shadow,.22s border-color;position:relative}
-  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ddd3bb}
+  .cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:.22s transform,.22s box-shadow,.22s border-color;position:relative}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ddd3bb}
   .card.featured{border-color:var(--gold)}
-  .tag{position:absolute;top:-12px;left:28px;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
-  .card h3{font-size:1.3rem;margin-bottom:5px}
-  .card .who{font-size:.86rem;color:var(--gold-d);font-weight:600;margin-bottom:16px}
-  .card ul{list-style:none;margin:0 0 18px;display:flex;flex-direction:column;gap:9px}
-  .card ul li{position:relative;padding-left:24px;font-size:.92rem;color:#36405a}
-  .card ul li::before{content:"✓";position:absolute;left:0;top:0;color:var(--gold-d);font-weight:800;font-size:.85rem}
-  .result{font-size:.88rem;color:var(--ink);background:var(--accent-soft);border-radius:10px;padding:12px 14px;margin-bottom:16px}
+  .tag{position:absolute;top:-12px;left:22px;background:var(--gold);color:var(--navy);font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+  .card .svic{width:46px;height:46px;border-radius:12px;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:14px}
+  .card h3{font-size:1.25rem;margin-bottom:4px}
+  .card .who{font-size:.82rem;color:var(--gold-d);font-weight:600;margin-bottom:14px}
+  .card ul{list-style:none;margin:0 0 16px;display:flex;flex-direction:column;gap:8px}
+  .card ul li{position:relative;padding-left:22px;font-size:.88rem;color:#36405a}
+  .card ul li .ic{position:absolute;left:0;top:3px;color:var(--gold-d);width:14px;height:14px;stroke-width:2.4}
+  .result{font-size:.84rem;color:var(--ink);background:var(--accent-soft);border-radius:10px;padding:11px 13px;margin-bottom:14px}
   .result b{color:var(--gold-d)}
   .price{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
-  .price .amt{font-family:var(--serif);font-size:1.45rem;font-weight:700;color:var(--navy)}
-  .price .per{font-size:.86rem;color:var(--muted)}
-  .price .btn{margin-top:14px;width:100%;justify-content:center}
+  .price .amt{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--navy)}
+  .price .per{font-size:.82rem;color:var(--muted)}
+  .price .btn{margin-top:14px;width:100%;justify-content:center;font-size:.9rem;padding:12px}
 
+  .audit-single{max-width:440px;margin:0 auto}
+  .svc-group-head{text-align:center;margin:50px 0 22px}
+  .svc-group-head h3{font-size:1.5rem;color:var(--navy)}
+  .svc-group-head p{font-size:.9rem;color:var(--muted);margin-top:4px}
+  .tier-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:760px;margin:0 auto}
   .results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1040px;margin:0 auto}
   .rcard{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff;text-align:center;transition:.22s transform,.22s box-shadow,.22s border-color}
   .rcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ddd3bb}
@@ -117,20 +139,20 @@
   .rcard .metric .desc{font-size:.84rem;color:#36405a}
 
   .process{background:var(--ivory)}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
   .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px}
-  .step .num{counter-increment:step;font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--gold)}
-  .step .num::before{content:"0" counter(step)}
-  .step h3{font-size:1.1rem;margin:8px 0 8px;font-family:inherit;font-weight:700}
+  .step .stic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--gold-d);display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:12px}
+  .step .num{font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--gold-d);letter-spacing:.1em}
+  .step h3{font-size:1.08rem;margin:4px 0 8px;font-family:inherit;font-weight:700}
   .step p{font-size:.9rem;color:var(--muted)}
 
   .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;max-width:1040px;margin:0 auto}
   .about p{color:#36405a;margin-bottom:16px;font-size:1.04rem}
-  .about .badge-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-  .badge{background:var(--accent-soft);color:var(--gold-d);font-size:.84rem;font-weight:600;padding:7px 13px;border-radius:999px}
+  .about .badge-row{display:grid;grid-template-columns:repeat(2,max-content);gap:14px;margin-top:22px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--gold-d);font-size:.84rem;font-weight:600;padding:9px 18px;border-radius:999px}
   .portrait{background:var(--navy);border-radius:18px;padding:34px;color:var(--cream)}
-  .portrait .big{font-family:var(--serif);font-size:2.6rem;color:var(--gold);font-weight:700}
-  .portrait .lbl{font-size:.9rem;color:#aeb7c8;margin-bottom:18px}
+  .portrait .big{font-family:var(--serif);font-size:2.4rem;color:var(--gold);font-weight:700}
+  .portrait .lbl{font-size:.9rem;color:#aeb7c8;margin-bottom:16px}
   .portrait hr{border:0;border-top:1px solid rgba(198,161,91,.25);margin:16px 0}
 
   .cta{background:radial-gradient(900px 400px at 50% 0%,rgba(198,161,91,.18),transparent),linear-gradient(140deg,#0b1626,#172c47);color:var(--cream);text-align:center}
@@ -139,33 +161,70 @@
   .cta p{color:#c3cad8;max-width:54ch;margin:0 auto 28px;font-size:1.08rem}
   .cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
   .cta-contacts{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;font-size:.94rem;color:#aeb7c8}
-  .cta-contacts a{color:#e6ddc8;font-weight:600}
+  .cta-contacts a{display:inline-flex;align-items:center;gap:7px;color:#e6ddc8;font-weight:600}
   .cta-contacts a:hover{color:#fff}
+  .cta-contacts .ic{color:var(--gold)}
 
   footer{background:#0b1626;color:#8893a6;text-align:center;padding:28px 0;font-size:.86rem}
   footer a{color:#aeb7c8}
 
-  .reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
+  .modal{position:fixed;inset:0;z-index:100;background:rgba(11,22,38,.6);backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding:40px 16px;overflow-y:auto}
+  .modal.open{display:flex}
+  .modal .formcard{max-width:480px;width:100%;animation:pop .25s ease both;position:relative}
+  .modal-close{position:absolute;top:14px;right:14px;background:none;border:0;font-size:1.5rem;color:var(--muted);cursor:pointer;line-height:1}
+
+  .reveal{opacity:0;transform:translateY(20px);transition:.6s cubic-bezier(.2,.7,.3,1)}
   .reveal.in{opacity:1;transform:none}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
   @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
     .toolgrid{grid-template-columns:repeat(2,1fr)}
+    .cards4{grid-template-columns:repeat(2,1fr)}
     .results-grid{grid-template-columns:repeat(2,1fr)}
     .steps{grid-template-columns:repeat(2,1fr)}
     .about-grid{grid-template-columns:1fr;gap:30px}
+    .logos{grid-template-columns:repeat(2,max-content)}
   }
   @media(max-width:680px){
-    section{padding:64px 0}
+    section{padding:62px 0}
     .nav-links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:var(--ivory);border-bottom:1px solid var(--line);padding:16px 24px;gap:16px}
     .nav-links.open{display:flex}
     .nav-links .nav-cta{width:100%;justify-content:center}
     .burger{display:block}
-    .caps,.cards3,.results-grid,.steps,.toolgrid,.stats{grid-template-columns:1fr}
-    .stats{max-width:360px}
+    .caps,.cards4,.results-grid,.steps,.toolgrid,.tier-pair{grid-template-columns:1fr}
+    .logos{grid-template-columns:1fr;justify-items:center}
+    .about .badge-row{grid-template-columns:1fr}
+    .lead-form .row{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5l-6 6a2 2 0 102.8 2.8l6-6a4 4 0 005-5.4l-2.6 2.6-2.1-2.1z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.4 7.2L3 21l1.8-6.6A8 8 0 1121 12z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 2.9a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.4c.9.3 1.9.6 2.9.7a2 2 0 011.7 2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0114 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M8 11h2M8 15h2M14 7h2M14 11h2M14 15h2"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M3 4h2l2.4 12h11l2-8H6.2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a5 5 0 007 0l2-2a5 5 0 00-7-7l-1 1M14 10a5 5 0 00-7 0l-2 2a5 5 0 007 7l1-1"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 13l4-3"/><path d="M4 19a9 9 0 1116 0"/></symbol>
+</svg>
 
 <header>
   <div class="wrap nav">
@@ -175,35 +234,64 @@
       <a href="#capabilities">Capabilities</a>
       <a href="#results">Results</a>
       <a href="#about">About</a>
-      <a class="btn btn-gold nav-cta" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Book a call</a>
+      <a class="btn btn-gold nav-cta" href="#" data-open-form>Get free snapshot</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu">☰</button>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Organic Growth Specialist · SEO · AEO · GEO</span>
-    <h1>First page on Google. Cited in AI answers. <em>Leads in your inbox.</em></h1>
-    <p class="lead">I take ownership of your organic growth from the technical foundation up. I fix what is holding your site back, build the topical authority that earns page-one rankings and AI citations, and shape every page around the queries your buyers convert on. You get leads, not a traffic chart.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Get my free growth snapshot</a>
-      <a class="btn btn-ghost-light" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Book a call</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><svg class="ic"><use href="#i-trend"/></svg> Organic Growth Specialist · SEO · AEO · GEO</span>
+      <h1>First page on Google. Cited in AI answers. <em>Leads in your inbox.</em></h1>
+      <p class="lead">I take ownership of organic growth end to end. I resolve what is holding your site back, build the topical authority that earns page-one rankings and AI citations, and shape every page around the queries your buyers convert on. You get qualified pipeline, measured and owned, not a traffic report.</p>
+      <div class="hero-stats">
+        <div class="hstat"><div class="n">5 → 10-15</div><div class="l">B2B leads: quarter to month</div></div>
+        <div class="hstat"><div class="n">+258%</div><div class="l">organic clicks in 6 months</div></div>
+        <div class="hstat"><div class="n">101</div><div class="l">pages cited across AI engines</div></div>
+      </div>
     </div>
-    <p class="proof">57+ keywords driven into Google's Top 3 · <b>+258%</b> organic clicks in 6 months · <b>101</b> pages cited across ChatGPT, Gemini and Google AI</p>
-    <div class="stats">
-      <div class="stat"><div class="n">5 → 10-15</div><div class="l">B2B SaaS leads: per quarter to per month</div></div>
-      <div class="stat"><div class="n">+258%</div><div class="l">Organic clicks in 6 months (e-commerce)</div></div>
-      <div class="stat"><div class="n">101</div><div class="l">AI-cited pages on SEMrush AI Search</div></div>
+    <div class="formcard">
+      <h3>Request your free growth snapshot</h3>
+      <p class="sub">A short, no-cost review of where you are losing visibility and leads. I reply within 24 hours.</p>
+      <form class="lead-form" data-lead>
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+        <input type="hidden" name="subject" value="New lead from portfolio — growth snapshot" />
+        <input type="hidden" name="from_name" value="Portfolio website" />
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+        <div class="row">
+          <div class="field"><label>Name</label><svg class="ic fic"><use href="#i-user"/></svg><input name="name" placeholder="Your name" required /></div>
+          <div class="field"><label>Email</label><svg class="ic fic"><use href="#i-mail"/></svg><input type="email" name="email" placeholder="you@company.com" required /></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Contact</label><svg class="ic fic"><use href="#i-phone"/></svg><input name="contact" placeholder="Phone / WhatsApp" /></div>
+          <div class="field"><label>Company</label><svg class="ic fic"><use href="#i-building"/></svg><input name="company" placeholder="Company / website" /></div>
+        </div>
+        <div class="field"><label>Service</label><svg class="ic fic"><use href="#i-gauge"/></svg>
+          <select name="service">
+            <option>SEO</option><option>AEO (AI answers)</option><option>GEO (generative search)</option>
+            <option>SEO Audit</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label>Message</label><textarea name="message" placeholder="Your website and your main goal"></textarea></div>
+        <button class="btn btn-gold" type="submit">Send my request <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div class="form-status" aria-live="polite"></div>
+      </form>
     </div>
   </div>
 </section>
 
 <div class="trust">
   <div class="wrap">
-    <p>Brands I have driven growth for</p>
+    <p>Verticals I have driven growth across</p>
     <div class="logos">
-      <span>Grest</span><span>SquareOps</span><span>Atmosly</span><span>UnFoldMart</span><span>Flâneur Chocolates</span><span>DocTrePat</span><span>PlayCTRL</span>
+      <span><svg class="ic"><use href="#i-cart"/></svg>Refurbished Electronics</span>
+      <span><svg class="ic"><use href="#i-code"/></svg>B2B SaaS &amp; DevOps</span>
+      <span><svg class="ic"><use href="#i-briefcase"/></svg>Digital Agency</span>
+      <span><svg class="ic"><use href="#i-cart"/></svg>Luxury D2C</span>
+      <span><svg class="ic"><use href="#i-globe"/></svg>Healthcare</span>
+      <span><svg class="ic"><use href="#i-cart"/></svg>Sports E-commerce</span>
     </div>
   </div>
 </div>
@@ -211,9 +299,9 @@
 <section class="whyme">
   <div class="wrap">
     <div class="inner reveal">
-      <span class="eyebrow">Why work with me</span>
+      <span class="eyebrow"><svg class="ic"><use href="#i-search"/></svg> Why work with me</span>
       <h2>I fix what blocks your rankings, then build what earns them.</h2>
-      <p>Rankings do not stall by accident. They stall on <b>broken links</b>, redirect chains, crawl and indexation errors, weak <b>Core Web Vitals</b>, thin content and missing <b>topical authority</b>. I find every one of these, fix them, and then build the content and authority that move your pages onto page one and into AI answers. You see the issues, the fixes and the leads, not a jargon-filled report. I own the outcome from audit to pipeline.</p>
+      <p>Rankings rarely stall by chance. They stall on <b>broken links</b>, redirect chains, crawl and indexation errors, weak <b>Core Web Vitals</b>, thin content and missing <b>topical authority</b>. I diagnose every one, resolve it, then build the content and authority that move your pages onto page one and into AI answers. You see the issues, the fixes and the leads, not a jargon report. I own the outcome from audit to pipeline.</p>
     </div>
   </div>
 </section>
@@ -221,19 +309,19 @@
 <section id="capabilities">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Capabilities</span>
+      <span class="eyebrow"><svg class="ic"><use href="#i-layers"/></svg> Capabilities</span>
       <h2 style="margin-top:14px">Full-stack organic growth</h2>
       <p>Every search surface, owned end to end.</p>
     </div>
     <div class="caps">
-      <div class="cap reveal"><div class="dot">On</div><div><h3>On-Page SEO</h3><p>Intent-matched content, title and heading architecture, internal linking and anchor-text strategy that compound rankings.</p></div></div>
-      <div class="cap reveal"><div class="dot">Off</div><div><h3>Off-Page SEO</h3><p>Authority building, digital PR, guest posting and paid submissions that strengthen your backlink profile and domain authority.</p></div></div>
-      <div class="cap reveal"><div class="dot">Lo</div><div><h3>Local SEO</h3><p>Google Business Profile, citations and local-intent targeting for geo-driven demand.</p></div></div>
-      <div class="cap reveal"><div class="dot">Te</div><div><h3>Technical SEO</h3><p>Crawl efficiency, indexation control, Core Web Vitals, broken-link and redirect clean-up, canonicalization, XML sitemaps and loss-free migrations.</p></div></div>
-      <div class="cap reveal"><div class="dot">Pr</div><div><h3>Programmatic SEO</h3><p>Template-driven pages that scale across thousands of long-tail, buyer-intent queries.</p></div></div>
-      <div class="cap reveal"><div class="dot">Se</div><div><h3>Semantic SEO</h3><p>Entity optimization, topic clusters and structured data that build topical authority and AI relevance.</p></div></div>
-      <div class="cap reveal"><div class="dot">AE</div><div><h3>AEO</h3><p>Answer-first content engineered for Google AI Overviews, AI Mode and featured snippets.</p></div></div>
-      <div class="cap reveal"><div class="dot">GE</div><div><h3>GEO</h3><p>Entity and citation strategy that gets your brand quoted by ChatGPT, Gemini and Perplexity.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-search"/></svg></div><div><h3>On-Page SEO</h3><p>Intent-matched content, title and heading architecture, internal linking and anchor-text strategy that compound rankings.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-link"/></svg></div><div><h3>Off-Page SEO</h3><p>Authority building, digital PR, guest posting and paid submissions that strengthen your backlink profile and domain authority.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-pin"/></svg></div><div><h3>Local SEO</h3><p>Google Business Profile, citations and local-intent targeting for geo-driven demand.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-wrench"/></svg></div><div><h3>Technical SEO</h3><p>Crawl efficiency, indexation control, Core Web Vitals, broken-link and redirect clean-up, canonicalization, XML sitemaps and loss-free migrations.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-code"/></svg></div><div><h3>Programmatic SEO</h3><p>Template-driven pages that scale across thousands of long-tail, buyer-intent queries.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-globe"/></svg></div><div><h3>Semantic SEO</h3><p>Entity optimization, topic clusters and structured data that build topical authority and AI relevance.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-message"/></svg></div><div><h3>AEO</h3><p>Answer-first content engineered for Google AI Overviews, AI Mode and featured snippets.</p></div></div>
+      <div class="cap reveal"><div class="capic"><svg class="ic"><use href="#i-ai"/></svg></div><div><h3>GEO</h3><p>Entity and citation strategy that gets your brand quoted by ChatGPT, Gemini and Perplexity.</p></div></div>
     </div>
   </div>
 </section>
@@ -241,14 +329,14 @@
 <section class="tools">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Tools</span>
+      <span class="eyebrow"><svg class="ic"><use href="#i-wrench"/></svg> Tools</span>
       <h2 style="margin-top:14px">The stack I run on</h2>
     </div>
     <div class="toolgrid">
-      <div class="toolcol reveal"><h4>Research &amp; Audit</h4><ul><li>SEMrush</li><li>Ahrefs</li><li>Screaming Frog</li><li>Ubersuggest</li></ul></div>
-      <div class="toolcol reveal"><h4>Analytics &amp; Reporting</h4><ul><li>Google Search Console</li><li>GA4</li><li>Looker Studio</li><li>ProRankTracker</li><li>AgencyAnalytics</li></ul></div>
-      <div class="toolcol reveal"><h4>AI &amp; Automation</h4><ul><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Perplexity</li><li>Zapier</li></ul></div>
-      <div class="toolcol reveal"><h4>CMS &amp; Implementation</h4><ul><li>WordPress</li><li>Shopify</li><li>Webflow</li><li>JSON-LD schema</li></ul></div>
+      <div class="toolcol reveal"><div class="tic"><svg class="ic"><use href="#i-search"/></svg></div><h4>Research &amp; Audit</h4><ul><li>SEMrush</li><li>Ahrefs</li><li>Screaming Frog</li><li>Ubersuggest</li></ul></div>
+      <div class="toolcol reveal"><div class="tic"><svg class="ic"><use href="#i-trend"/></svg></div><h4>Analytics &amp; Reporting</h4><ul><li>Google Search Console</li><li>GA4</li><li>Looker Studio</li><li>ProRankTracker</li></ul></div>
+      <div class="toolcol reveal"><div class="tic"><svg class="ic"><use href="#i-ai"/></svg></div><h4>AI &amp; Automation</h4><ul><li>ChatGPT</li><li>Claude</li><li>Gemini &amp; Perplexity</li><li>Zapier</li></ul></div>
+      <div class="toolcol reveal"><div class="tic"><svg class="ic"><use href="#i-code"/></svg></div><h4>CMS &amp; Implementation</h4><ul><li>WordPress</li><li>Shopify</li><li>Webflow</li><li>JSON-LD schema</li></ul></div>
     </div>
   </div>
 </section>
@@ -256,90 +344,86 @@
 <section id="services">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Work with me</span>
-      <h2 style="margin-top:14px">Services</h2>
-      <p>A one-time diagnosis or an ongoing growth partner. Each engagement is measured on leads, not activity.</p>
+      <span class="eyebrow"><svg class="ic"><use href="#i-briefcase"/></svg> Packages</span>
+      <h2 style="margin-top:14px">Pick your scope</h2>
+      <p>Start with a one-time audit, then choose a Basic or Pro tier for each service. Prices scale with scope and are easy to combine.</p>
     </div>
-    <div class="cards3">
-      <div class="card reveal">
-        <h3>SEO Audit</h3>
-        <div class="who">For brands that have stopped climbing</div>
-        <ul>
-          <li>Technical review: crawl, indexation, Core Web Vitals, broken links, redirect chains, canonicalization and sitemaps</li>
-          <li>On-page, content-gap and semantic coverage analysis</li>
-          <li>Topical-authority and backlink-profile assessment</li>
-          <li>Prioritised 90-day roadmap, sequenced by revenue impact</li>
-        </ul>
-        <div class="result">An audit at this depth surfaced the fixes that moved a client from an average position of <b>15.4 to 8.6</b> and into <b>57+ Top-3</b> rankings.</div>
-        <div class="price">
-          <span class="amt">₹18,000</span> <span class="per">· one-time</span>
-          <a class="btn btn-outline" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Request audit</a>
-        </div>
-      </div>
-      <div class="card featured reveal">
-        <span class="tag">Most popular</span>
-        <h3>SEO</h3>
-        <div class="who">End-to-end growth, built for leads</div>
-        <ul>
-          <li>On-page, off-page, local, technical and programmatic SEO</li>
-          <li>Topical-authority content strategy, executed not just advised</li>
-          <li>Technical fixes: Core Web Vitals, broken links, redirects, internal linking and schema</li>
-          <li>Monthly reporting on rankings, traffic and leads</li>
-        </ul>
-        <div class="result"><b>+258%</b> organic clicks in six months for an e-commerce brand, and a <b>3.6x</b> rise in impressions that lifted B2B SaaS leads from 5 a quarter to 10 to 15 a month.</div>
-        <div class="price">
-          <span class="amt">₹45,000</span> <span class="per">· per month</span>
-          <a class="btn btn-gold" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Start a retainer</a>
-        </div>
-      </div>
-      <div class="card reveal">
-        <h3>AEO</h3>
-        <div class="who">Own the answer in Google AI</div>
-        <ul>
-          <li>Answer-first content for AI Overviews, AI Mode and featured snippets</li>
-          <li>Entity and semantic optimization for machine readability</li>
-          <li>Question, intent and prompt mapping</li>
-          <li>FAQ, structured data and citation tracking</li>
-        </ul>
-        <div class="result">Content structured this way earned pages cited across <b>Google AI Overviews and AI Mode</b> for a brand that did not previously appear there.</div>
-        <div class="price">
-          <span class="amt">₹55,000</span> <span class="per">· per month</span>
-          <a class="btn btn-outline" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Start AEO</a>
-        </div>
-      </div>
-      <div class="card reveal">
-        <h3>GEO</h3>
-        <div class="who">Get cited by the AI models</div>
-        <ul>
-          <li>Generative-search content and entity strategy</li>
-          <li>Brand presence across ChatGPT, Gemini and Perplexity</li>
-          <li>Prompt and citation research</li>
-          <li>LLM visibility monitoring and AI-mention reporting</li>
-        </ul>
-        <div class="result"><b>101</b> AI-cited pages and 30 brand mentions across SEMrush AI Search, including <b>62</b> pages cited in ChatGPT and 31 in Gemini for a single client.</div>
-        <div class="price">
-          <span class="amt">₹60,000</span> <span class="per">· per month</span>
-          <a class="btn btn-outline" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Start GEO</a>
-        </div>
-      </div>
-    </div>
+    <div class="audit-single"><div class="card reveal">
+        <div class="svic"><svg class="ic"><use href="#i-search"/></svg></div>
+        <h3>SEO Audit</h3><div class="who">Start here: one-time diagnosis</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Technical, crawl &amp; indexation review</li><li><svg class="ic"><use href="#i-check"/></svg>Core Web Vitals, broken links, redirects, canonicals</li><li><svg class="ic"><use href="#i-check"/></svg>Topical-authority &amp; backlink assessment</li><li><svg class="ic"><use href="#i-check"/></svg>Prioritised 90-day roadmap</li></ul>
+        <div class="result">A forensic audit uncovered the fixes that moved a client from position <b>15.4 to 8.6</b> and into <b>57+ Top-3</b> rankings.</div>
+        <div class="price"><span class="amt">₹18,000</span> <span class="per">· one-time</span>
+          <button class="btn btn-navy" data-open-form data-service="SEO Audit">Enquire</button></div>
+      </div></div>
+    <div class="svc-group-head reveal"><h3>SEO Growth</h3><p>Organic rankings and qualified leads</p></div>
+    <div class="tier-pair"><div class="card reveal">
+        <div class="svic"><svg class="ic"><use href="#i-trend"/></svg></div>
+        <h3>SEO · Basic</h3><div class="who">Foundations &amp; steady growth</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>On-page &amp; technical SEO</li><li><svg class="ic"><use href="#i-check"/></svg>Keyword &amp; content strategy</li><li><svg class="ic"><use href="#i-check"/></svg>Core technical fixes &amp; schema</li><li><svg class="ic"><use href="#i-check"/></svg>Monthly rankings &amp; traffic report</li></ul>
+        <div class="result"><b>60%+</b> organic traffic growth and page-one rankings for a B2B product.</div>
+        <div class="price"><span class="amt">₹45,000</span> <span class="per">· per month</span>
+          <button class="btn btn-outline" data-open-form data-service="SEO">Enquire</button></div>
+      </div><div class="card featured reveal"><span class="tag">Pro</span>
+        <div class="svic"><svg class="ic"><use href="#i-trend"/></svg></div>
+        <h3>SEO · Pro</h3><div class="who">Full-funnel, lead-focused</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Everything in Basic</li><li><svg class="ic"><use href="#i-check"/></svg>Off-page, local &amp; programmatic SEO</li><li><svg class="ic"><use href="#i-check"/></svg>Topical-authority content at scale</li><li><svg class="ic"><use href="#i-check"/></svg>Conversion-focused internal linking</li><li><svg class="ic"><use href="#i-check"/></svg>Priority execution</li></ul>
+        <div class="result"><b>+258%</b> organic clicks in six months, with B2B leads rising from <b>5 a quarter to 10 to 15 a month</b>.</div>
+        <div class="price"><span class="amt">₹75,000</span> <span class="per">· per month</span>
+          <button class="btn btn-gold" data-open-form data-service="SEO">Enquire</button></div>
+      </div></div>
+    <div class="svc-group-head reveal"><h3>AEO · AI Answers</h3><p>Visibility inside Google's AI results</p></div>
+    <div class="tier-pair"><div class="card reveal">
+        <div class="svic"><svg class="ic"><use href="#i-message"/></svg></div>
+        <h3>AEO · Basic</h3><div class="who">Show up in AI answers</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Answer-first content for snippets &amp; AI Overviews</li><li><svg class="ic"><use href="#i-check"/></svg>Entity &amp; FAQ schema</li><li><svg class="ic"><use href="#i-check"/></svg>Question &amp; intent mapping</li><li><svg class="ic"><use href="#i-check"/></svg>Citation tracking</li></ul>
+        <div class="result">Content surfaced in <b>featured snippets and Google AI Overviews</b>.</div>
+        <div class="price"><span class="amt">₹55,000</span> <span class="per">· per month</span>
+          <button class="btn btn-outline" data-open-form data-service="AEO (AI answers)">Enquire</button></div>
+      </div><div class="card featured reveal"><span class="tag">Pro</span>
+        <div class="svic"><svg class="ic"><use href="#i-message"/></svg></div>
+        <h3>AEO · Pro</h3><div class="who">Own the answer box</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Everything in Basic</li><li><svg class="ic"><use href="#i-check"/></svg>Full semantic &amp; entity optimization</li><li><svg class="ic"><use href="#i-check"/></svg>Google AI Mode coverage</li><li><svg class="ic"><use href="#i-check"/></svg>Competitor AI-gap capture</li><li><svg class="ic"><use href="#i-check"/></svg>Monthly AI-visibility reporting</li></ul>
+        <div class="result">Earned <b>AI Overview and AI Mode citations</b> for a brand that previously had none.</div>
+        <div class="price"><span class="amt">₹85,000</span> <span class="per">· per month</span>
+          <button class="btn btn-gold" data-open-form data-service="AEO (AI answers)">Enquire</button></div>
+      </div></div>
+    <div class="svc-group-head reveal"><h3>GEO · Generative Search</h3><p>Citations in ChatGPT, Gemini &amp; Perplexity</p></div>
+    <div class="tier-pair"><div class="card reveal">
+        <div class="svic"><svg class="ic"><use href="#i-ai"/></svg></div>
+        <h3>GEO · Basic</h3><div class="who">Get cited by the models</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Generative-search content &amp; entity strategy</li><li><svg class="ic"><use href="#i-check"/></svg>Presence across ChatGPT &amp; Gemini</li><li><svg class="ic"><use href="#i-check"/></svg>Prompt &amp; citation research</li></ul>
+        <div class="result">Brand established as a <b>cited source in ChatGPT and Gemini</b>.</div>
+        <div class="price"><span class="amt">₹60,000</span> <span class="per">· per month</span>
+          <button class="btn btn-outline" data-open-form data-service="GEO (generative search)">Enquire</button></div>
+      </div><div class="card featured reveal"><span class="tag">Pro</span>
+        <div class="svic"><svg class="ic"><use href="#i-ai"/></svg></div>
+        <h3>GEO · Pro</h3><div class="who">Dominate generative search</div>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Everything in Basic</li><li><svg class="ic"><use href="#i-check"/></svg>Perplexity &amp; Google AI coverage</li><li><svg class="ic"><use href="#i-check"/></svg>LLM visibility monitoring</li><li><svg class="ic"><use href="#i-check"/></svg>Citation-share growth program</li><li><svg class="ic"><use href="#i-check"/></svg>Monthly reporting</li></ul>
+        <div class="result"><b>101</b> AI-cited pages and 30 brand mentions, including <b>62</b> ChatGPT and <b>31</b> Gemini citations.</div>
+        <div class="price"><span class="amt">₹95,000</span> <span class="per">· per month</span>
+          <button class="btn btn-gold" data-open-form data-service="GEO (generative search)">Enquire</button></div>
+      </div></div>
   </div>
 </section>
 
 <section id="results">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Results</span>
-      <h2 style="margin-top:14px">Selected case studies</h2>
-      <p>Real outcomes across e-commerce, B2B SaaS, D2C, healthcare and international markets.</p>
+      <span class="eyebrow"><svg class="ic"><use href="#i-trend"/></svg> Results</span>
+      <h2 style="margin-top:14px">Growth across every vertical</h2>
+      <p>Real outcomes in e-commerce, B2B SaaS, D2C, agency and international markets. Client identities kept confidential.</p>
     </div>
     <div class="results-grid">
-      <div class="rcard reveal"><div class="bn">Grest</div><div class="niche">Refurbished electronics · E-commerce</div><div class="metric"><span class="big">+258%</span><span class="desc">organic clicks (20.2K → 72.4K) in 6 months</span></div><div class="metric"><span class="big">15.4→8.6</span><span class="desc">avg. position · 57+ Top-3 keywords</span></div></div>
-      <div class="rcard reveal"><div class="bn">SquareOps</div><div class="niche">DevOps &amp; Cloud · B2B SaaS</div><div class="metric"><span class="big">3.6×</span><span class="desc">impressions (631K → 2.27M)</span></div><div class="metric"><span class="big">5→10-15</span><span class="desc">leads/quarter → leads/month</span></div></div>
-      <div class="rcard reveal"><div class="bn">UnFoldMart</div><div class="niche">Agency · AI Search / GEO</div><div class="metric"><span class="big">101</span><span class="desc">AI-cited pages &amp; 30 brand mentions</span></div><div class="metric"><span class="big">398K</span><span class="desc">German search impressions</span></div></div>
-      <div class="rcard reveal"><div class="bn">Atmosly</div><div class="niche">Kubernetes &amp; DevOps · B2B</div><div class="metric"><span class="big">60%+</span><span class="desc">organic traffic growth, page-one rankings</span></div></div>
-      <div class="rcard reveal"><div class="bn">Flâneur Chocolates</div><div class="niche">Luxury D2C · E-commerce</div><div class="metric"><span class="big">503K</span><span class="desc">impressions · 9.4 avg. position via schema</span></div></div>
-      <div class="rcard reveal"><div class="bn">DocTrePat</div><div class="niche">Healthcare · International</div><div class="metric"><span class="big">400%+</span><span class="desc">organic traffic growth (agency-reported)</span></div></div>
+      <div class="rcard reveal"><div class="bn">Refurbished Electronics</div><div class="niche">E-commerce · India</div><div class="metric"><span class="big">+258%</span><span class="desc">organic clicks (20.2K → 72.4K) in 6 months</span></div><div class="metric"><span class="big">15.4→8.6</span><span class="desc">avg. position · 57+ Top-3 keywords</span></div></div>
+      <div class="rcard reveal"><div class="bn">B2B DevOps &amp; Cloud</div><div class="niche">B2B SaaS · India &amp; US</div><div class="metric"><span class="big">612K→4.32M</span><span class="desc">impressions</span></div><div class="metric"><span class="big">5→10-15</span><span class="desc">leads/quarter → leads/month</span></div></div>
+      <div class="rcard reveal"><div class="bn">Digital Agency</div><div class="niche">Multi-Market · India &amp; Germany</div><div class="metric"><span class="big">101</span><span class="desc">AI-cited pages &amp; 30 brand mentions</span></div><div class="metric"><span class="big">398K</span><span class="desc">German search impressions</span></div></div>
+      <div class="rcard reveal"><div class="bn">B2B Kubernetes</div><div class="niche">B2B SaaS · India &amp; US</div><div class="metric"><span class="big">60%+</span><span class="desc">organic traffic growth, page-one rankings</span></div></div>
+      <div class="rcard reveal"><div class="bn">Luxury D2C Chocolate</div><div class="niche">E-commerce · India</div><div class="metric"><span class="big">503K</span><span class="desc">impressions · 9.4 avg. position via schema</span></div></div>
+      <div class="rcard reveal"><div class="bn">Healthcare / Medical Tourism</div><div class="niche">International · Kenya &amp; Nigeria</div><div class="metric"><span class="big">400%+</span><span class="desc">organic traffic growth (agency-reported)</span></div></div>
+    </div>
+    <div style="text-align:center;margin-top:40px">
+      <a class="btn btn-navy" href="case-studies.html">Read the detailed case studies <svg class="ic"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -347,14 +431,14 @@
 <section id="process" class="process">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">How I work</span>
+      <span class="eyebrow"><svg class="ic"><use href="#i-gauge"/></svg> How I work</span>
       <h2 style="margin-top:14px">A process built around conversion</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><div class="num"></div><h3>Fix the foundation</h3><p>Resolve crawl and indexation errors, Core Web Vitals, broken links and redirect chains so rankings can hold.</p></div>
-      <div class="step reveal"><div class="num"></div><h3>Build topical authority</h3><p>Map buyer intent, build topic clusters and the internal-link structure that earns page-one positions.</p></div>
-      <div class="step reveal"><div class="num"></div><h3>Win the AI surfaces</h3><p>Answer-first content, entities and schema engineered to earn citations in Google AI, ChatGPT, Gemini and Perplexity.</p></div>
-      <div class="step reveal"><div class="num"></div><h3>Measure &amp; compound</h3><p>Track rankings, traffic, AI mentions and leads, then reinvest in what converts.</p></div>
+      <div class="step reveal"><div class="stic"><svg class="ic"><use href="#i-wrench"/></svg></div><div class="num">01</div><h3>Fix the foundation</h3><p>Resolve crawl and indexation errors, Core Web Vitals, broken links and redirect chains so rankings hold.</p></div>
+      <div class="step reveal"><div class="stic"><svg class="ic"><use href="#i-layers"/></svg></div><div class="num">02</div><h3>Build topical authority</h3><p>Map buyer intent, build topic clusters and the internal-link structure that earns page-one positions.</p></div>
+      <div class="step reveal"><div class="stic"><svg class="ic"><use href="#i-ai"/></svg></div><div class="num">03</div><h3>Win the AI surfaces</h3><p>Answer-first content, entities and schema engineered to earn citations in Google AI, ChatGPT, Gemini and Perplexity.</p></div>
+      <div class="step reveal"><div class="stic"><svg class="ic"><use href="#i-trend"/></svg></div><div class="num">04</div><h3>Measure &amp; compound</h3><p>Track rankings, traffic, AI mentions and leads, then reinvest in what converts.</p></div>
     </div>
   </div>
 </section>
@@ -363,23 +447,21 @@
   <div class="wrap">
     <div class="about-grid">
       <div class="reveal">
-        <span class="eyebrow">About</span>
+        <span class="eyebrow"><svg class="ic"><use href="#i-user"/></svg> About</span>
         <h2 style="margin:14px 0 20px">Hi, I'm Mahak.</h2>
         <p>I am an organic growth specialist with 3+ years driving SEO, AEO and GEO results for brands across B2B SaaS, DevOps, e-commerce, D2C, healthcare and agency work, in India and seven international markets.</p>
-        <p>I care about one number more than rankings: the pipeline your search presence generates. I fix the technical issues holding you back, build the topical authority that earns page-one and AI visibility, and take ownership of the outcome end to end. No hand-offs, no activity theatre, just an operator accountable to growth.</p>
+        <p>I care about one number more than rankings: the pipeline your search presence generates. I resolve the technical issues holding you back, build the topical authority that earns page-one and AI visibility, and take ownership of the outcome end to end. No hand-offs, no activity theatre, just an operator accountable to growth.</p>
         <div class="badge-row">
-          <span class="badge">B2B SaaS</span><span class="badge">E-commerce &amp; D2C</span><span class="badge">International SEO</span><span class="badge">AI Search</span>
+          <span class="badge"><svg class="ic"><use href="#i-code"/></svg>B2B SaaS</span>
+          <span class="badge"><svg class="ic"><use href="#i-cart"/></svg>E-commerce &amp; D2C</span>
+          <span class="badge"><svg class="ic"><use href="#i-globe"/></svg>International SEO</span>
+          <span class="badge"><svg class="ic"><use href="#i-ai"/></svg>AI Search</span>
         </div>
       </div>
       <div class="portrait reveal">
-        <div class="big">3+ yrs</div>
-        <div class="lbl">SEO, AEO &amp; GEO</div>
-        <hr />
-        <div class="big" style="font-size:2rem">7</div>
-        <div class="lbl">international markets served</div>
-        <hr />
-        <div class="big" style="font-size:2rem">8+</div>
-        <div class="lbl">brands grown across verticals</div>
+        <div class="big">3+ yrs</div><div class="lbl">SEO, AEO &amp; GEO</div><hr/>
+        <div class="big" style="font-size:2rem">7</div><div class="lbl">international markets served</div><hr/>
+        <div class="big" style="font-size:2rem">8+</div><div class="lbl">brands grown across verticals</div>
       </div>
     </div>
   </div>
@@ -387,47 +469,96 @@
 
 <section class="cta">
   <div class="wrap">
-    <span class="eyebrow">Let's talk</span>
+    <span class="eyebrow"><svg class="ic"><use href="#i-message"/></svg> Let's talk</span>
     <h2>Ready to turn search into leads?</h2>
-    <p>Tell me your website and your goal. I will send back a short, no-cost snapshot of the exact issues capping your rankings and where you are losing leads on Google and in AI answers.</p>
+    <p>Tell me your website and your goal, and I will send back a free snapshot of the exact issues capping your rankings and where you are losing leads on Google and in AI answers.</p>
     <div class="cta-row">
-      <a class="btn btn-gold" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Get my free snapshot</a>
-      <a class="btn btn-ghost-light" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener">Book a call</a>
+      <button class="btn btn-gold" data-open-form>Request free snapshot</button>
+      <a class="btn btn-ghost-light" href="https://cal.com/mahak-jain-l6iqrx" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cal"/></svg> Book a call</a>
     </div>
     <div class="cta-contacts">
-      <span>📧 <a href="mailto:work.mahakjain@gmail.com">work.mahakjain@gmail.com</a></span>
-      <span>📱 <a href="tel:+917355413896">+91 73554 13896</a></span>
-      <span>💼 <a href="https://www.linkedin.com/in/mahak-jain-848319243/" target="_blank" rel="noopener">LinkedIn</a></span>
-      <span>📍 Gurugram · Remote worldwide</span>
+      <span><svg class="ic"><use href="#i-mail"/></svg> <a href="mailto:work.mahakjain@gmail.com">work.mahakjain@gmail.com</a></span>
+      <span><svg class="ic"><use href="#i-phone"/></svg> <a href="tel:+917355413896">+91 73554 13896</a></span>
+      <span><svg class="ic"><use href="#i-pin"/></svg> Gurugram · Remote worldwide</span>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">© <span id="yr"></span> Mahak Jain · Organic Growth Specialist · SEO, AEO &amp; GEO · <a href="mailto:work.mahakjain@gmail.com">work.mahakjain@gmail.com</a></div>
-</footer>
+<footer><div class="wrap">© <span id="yr"></span> Mahak Jain · Organic Growth Specialist · SEO, AEO &amp; GEO · <a href="mailto:work.mahakjain@gmail.com">work.mahakjain@gmail.com</a></div></footer>
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"Mahak Jain",
-  "jobTitle":"Organic Growth Specialist (SEO, AEO, GEO)",
-  "email":"mailto:work.mahakjain@gmail.com",
-  "telephone":"+91-7355413896",
-  "address":{"@type":"PostalAddress","addressLocality":"Gurugram","addressCountry":"IN"},
-  "url":"https://mj311201-cpu.github.io/mahak-jain-aeo-seo-geo-portfolio/",
-  "sameAs":["https://www.linkedin.com/in/mahak-jain-848319243/"],
-  "knowsAbout":["SEO","Answer Engine Optimization","Generative Engine Optimization","Technical SEO","International SEO","Programmatic SEO","Semantic SEO","AI Search Visibility"]
-}
-</script>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Contact form">
+  <div class="formcard">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <h3>Request your free growth snapshot</h3>
+    <p class="sub">A short, no-cost review. I reply within 24 hours.</p>
+    <form class="lead-form" data-lead>
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+      <input type="hidden" name="subject" value="New lead from portfolio — growth snapshot" />
+      <input type="hidden" name="from_name" value="Portfolio website" />
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+      <div class="row">
+        <div class="field"><label>Name</label><svg class="ic fic"><use href="#i-user"/></svg><input name="name" placeholder="Your name" required /></div>
+        <div class="field"><label>Email</label><svg class="ic fic"><use href="#i-mail"/></svg><input type="email" name="email" placeholder="you@company.com" required /></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>Contact</label><svg class="ic fic"><use href="#i-phone"/></svg><input name="contact" placeholder="Phone / WhatsApp" /></div>
+        <div class="field"><label>Company</label><svg class="ic fic"><use href="#i-building"/></svg><input name="company" placeholder="Company / website" /></div>
+      </div>
+      <div class="field"><label>Service</label><svg class="ic fic"><use href="#i-gauge"/></svg>
+        <select name="service" id="modalService">
+          <option>SEO</option><option>AEO (AI answers)</option><option>GEO (generative search)</option>
+          <option>SEO Audit</option><option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field"><label>Message</label><textarea name="message" placeholder="Your website and your main goal"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send my request <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <div class="form-status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
 <script>
   var burger=document.getElementById('burger'),menu=document.getElementById('menu');
   burger.addEventListener('click',function(){menu.classList.toggle('open')});
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
+  menu.querySelectorAll('a:not([data-open-form])').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
   document.getElementById('yr').textContent=new Date().getFullYear();
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  var modal=document.getElementById('modal'),modalClose=document.getElementById('modalClose');
+  function openModal(service){
+    if(service){var s=document.getElementById('modalService');for(var i=0;i<s.options.length;i++){if(s.options[i].value===service||s.options[i].text===service){s.selectedIndex=i;break;}}}
+    modal.classList.add('open');document.body.style.overflow='hidden';menu.classList.remove('open');
+  }
+  function closeModal(){modal.classList.remove('open');document.body.style.overflow='';}
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.querySelectorAll('[data-open-form]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();openModal(b.getAttribute('data-service'));});});
+
+  document.querySelectorAll('form[data-lead]').forEach(function(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var status=form.querySelector('.form-status');
+      var btn=form.querySelector('button[type=submit]');
+      var data=Object.fromEntries(new FormData(form).entries());
+      if(data.access_key==='YOUR_WEB3FORMS_ACCESS_KEY'){status.className='form-status err';status.textContent='Form not connected yet. Add your Web3Forms access key.';return;}
+      btn.disabled=true;btn.style.opacity=.7;status.className='form-status';status.textContent='';
+      fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(j.success){form.reset();status.className='form-status ok';status.textContent='Thank you. Your request is in. I will reply within 24 hours.';}
+        else{status.className='form-status err';status.textContent='Something went wrong. Please email work.mahakjain@gmail.com.';}
+      })
+      .catch(function(){status.className='form-status err';status.textContent='Network error. Please email work.mahakjain@gmail.com.';})
+      .finally(function(){btn.disabled=false;btn.style.opacity=1;});
+    });
+  });
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%4*0.06)+'s';io.observe(el);});
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mahak Jain","jobTitle":"Organic Growth Specialist (SEO, AEO, GEO)","email":"mailto:work.mahakjain@gmail.com","telephone":"+91-7355413896","address":{"@type":"PostalAddress","addressLocality":"Gurugram","addressCountry":"IN"},"url":"https://mj311201-cpu.github.io/mahak-jain-organic-growth-specialist/","sameAs":["https://www.linkedin.com/in/mahak-jain-848319243/"],"knowsAbout":["SEO","Answer Engine Optimization","Generative Engine Optimization","Technical SEO","International SEO","Programmatic SEO","Semantic SEO","AI Search Visibility"]}
 </script>
 </body>
 </html>
