@@ -256,7 +256,7 @@
       <h3>Request your free growth snapshot</h3>
       <p class="sub">A short, no-cost review of where you are losing visibility and leads. I reply within 24 hours.</p>
       <form class="lead-form" data-lead>
-        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+        <input type="hidden" name="access_key" value="db83c306-25b4-4729-ae0a-9f2b465ecabd" />
         <input type="hidden" name="subject" value="New lead from portfolio — growth snapshot" />
         <input type="hidden" name="from_name" value="Portfolio website" />
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
@@ -492,7 +492,7 @@
     <h3>Request your free growth snapshot</h3>
     <p class="sub">A short, no-cost review. I reply within 24 hours.</p>
     <form class="lead-form" data-lead>
-      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+      <input type="hidden" name="access_key" value="db83c306-25b4-4729-ae0a-9f2b465ecabd" />
       <input type="hidden" name="subject" value="New lead from portfolio — growth snapshot" />
       <input type="hidden" name="from_name" value="Portfolio website" />
       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
@@ -540,7 +540,7 @@
       var status=form.querySelector('.form-status');
       var btn=form.querySelector('button[type=submit]');
       var data=Object.fromEntries(new FormData(form).entries());
-      if(data.access_key==='YOUR_WEB3FORMS_ACCESS_KEY'){status.className='form-status err';status.textContent='Form not connected yet. Add your Web3Forms access key.';return;}
+      if(data.access_key==='db83c306-25b4-4729-ae0a-9f2b465ecabd'){status.className='form-status err';status.textContent='Form not connected yet. Add your Web3Forms access key.';return;}
       btn.disabled=true;btn.style.opacity=.7;status.className='form-status';status.textContent='';
       fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json();})
