@@ -540,7 +540,7 @@
       var status=form.querySelector('.form-status');
       var btn=form.querySelector('button[type=submit]');
       var data=Object.fromEntries(new FormData(form).entries());
-      if(data.access_key==='db83c306-25b4-4729-ae0a-9f2b465ecabd'){status.className='form-status err';status.textContent='Form not connected yet. Add your Web3Forms access key.';return;}
+      if(data.access_key==='YOUR_WEB3FORMS_ACCESS_KEY'){status.className='form-status err';status.textContent='Form not connected yet. Add your Web3Forms access key.';return;}
       btn.disabled=true;btn.style.opacity=.7;status.className='form-status';status.textContent='';
       fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json();})
